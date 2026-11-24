@@ -1,0 +1,13 @@
+{
+  "schema": "studio-niko-design.provenance/v1",
+  "publisher": "Studio Niko Design",
+  "brand_alias": "Niko Studio Design",
+  "account": "Nikoju1977",
+  "repository": "https://github.com/Nikoju1977/Medivision-ai-pro",
+  "record_date": "2026-11-24",
+  "baseline_git_commit": "7ca6ac30689b6a0d7898fd630861cb035f1ae160",
+  "rights": "Repository attribution only; existing licenses and third-party rights remain unchanged. No additional restrictions or claim over third-party authorship.",
+  "license_file": "LICENSE.txt",
+  "integrity_registry": "https://github.com/Nikoju1977/Nikoju1977/tree/main/provenance",
+  "verification": "Git commit identifiers are not personal signatures or independent timestamps."
+}
